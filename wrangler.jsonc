@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dailyfacts-mcp",
+  "account_id": "3f4221ab2d452ca154fb94e17007b43c",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-03",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "dailyfacts.uk/mcp*",
+      "zone_name": "dailyfacts.uk"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}

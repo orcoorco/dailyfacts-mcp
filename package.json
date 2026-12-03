@@ -1,0 +1,14 @@
+{
+  "name": "dailyfacts-mcp",
+  "version": "1.0.0",
+  "description": "Public Remote MCP server for Daily Facts Podcasts (dailyfacts.uk)",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}
