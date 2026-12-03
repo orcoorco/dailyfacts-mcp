@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "uk.dailyfacts/dailyfacts-mcp",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.orcoorco/dailyfacts-mcp",
   "title": "Daily Facts Podcasts",
-  "description": "Public MCP server for 510+ free CEFR A1-A2 language-learning podcast episodes in German, Spanish, French, English, Portuguese, and Italian.",
+  "description": "Public MCP server for 510+ free CEFR A1-A2 language-learning podcast episodes in 6 languages.",
   "version": "1.0.0",
   "websiteUrl": "https://dailyfacts.uk/mcp",
   "repository": {
